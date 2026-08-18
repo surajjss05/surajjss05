@@ -23,7 +23,7 @@
 ```python
 suraj = {
     "name"             : "Suraj Sunil Shinde",
-    "year"             : "First Year BCA 🎓",
+    "year"             : "Second Year BCA 🎓",
     "location"         : "India 🇮🇳",
     "current_learning" : ["HTML", "CSS", "JavaScript", "Python basics", "C basics"],
     "interests"        : ["Web Development", "AI & ML", "Game Dev (baby steps 🎮)", "College Events"],
