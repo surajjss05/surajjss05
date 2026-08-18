@@ -10,7 +10,7 @@
 
 <br/>
 
-**`First-year BCA student | Building things, breaking things, learning everything`**
+**`Second-year BCA student | Building things, breaking things, learning everything`**
 
 > *"Still writing Chapter 1 — and honestly, it's going great."*
 
